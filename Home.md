@@ -5,10 +5,10 @@ Welcome to the project-group-13 wiki!
 
 
 ## DELIVERABLE 1
-[Link Text](WikiPage)
+[Domain Model](domain model)
 
 ## TESTING REPORTS
 
 
 ##SPRINT REPORTS
-[Link Text](WikiPage)
+[Sprint 1](sprint1)
