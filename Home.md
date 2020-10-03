@@ -5,7 +5,7 @@ Welcome to the project-group-13 wiki!
 
 
 ## DELIVERABLE 1
-[Domain Model](domainmodel)
+[Domain Model](Domain Model)
 
 ## TESTING REPORTS
 
