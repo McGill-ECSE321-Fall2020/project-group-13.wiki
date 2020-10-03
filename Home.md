@@ -10,6 +10,6 @@ Welcome to the project-group-13 wiki!
 ## TESTING REPORTS
 
 
-##SPRINT REPORTS
+## SPRINT REPORTS
 
 [Sprint 1](sprint1)
