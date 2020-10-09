@@ -6,6 +6,14 @@
 * Tested the implemented persistence layer using JUnit
 * Configured system to run with Spring Boot, Gradle, Travis CI, and Heroku
 * Set up initial GitHub Wiki and project backlog
+## Efforts Table
+| Name             | Contribution | Hours |
+|------------------|--------------|-------|
+| Matthias Arabian |              |       |
+| Cesar Arnouk     |              |       |
+| David Deng       |              |       |
+| Jake Pogharian   |              |       |
+| Ibrahim Taseer   |              |       |
 # Condensed Meeting Minutes
 *All meetings are virtual for this sprint. Work sessions where no notable decisions are made are not shown.*
 ## Meeting 1
