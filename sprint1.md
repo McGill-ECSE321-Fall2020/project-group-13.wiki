@@ -29,14 +29,25 @@
 * Made key design decisions
 * Agreed to incorporate the domain model into UML Lab the next day
 
-## Meeting 2
-**Attendees**: Matthias Arabian, Cesar Arnouk, David Deng, Jake Pogharian, Ibrahim Taseer
+## Meeting 3
+**Attendees**: Matthias Arabian, Cesar Arnouk, Jake Pogharian, Ibrahim Taseer
 #### Date: October 1st, 2020
-#### Time: 9:30PM to 11:00PM
+#### Time: 9:30PM to 10:30PM
 #### Minutes
-* Everyone presented his version of the domain model
-* Drafted a final domain model, basing mostly on the one presented by Cesar Arnouk
-* Made key design decisions
-* Agreed to incorporate the domain model into UML Lab the next day
+* Decided that basic configuration must be set up before further assignment of tasks
+** Jake: Set up Spring Boot and Gradle Project
+** Matthias: Set up UML Lab
+** Jake: Set up Travis CI
+
+## Meeting 3
+**Attendees**: Matthias Arabian, Cesar Arnouk, Jake Pogharian, Ibrahim Taseer
+#### Date: October 5th, 2020
+#### Time: 4:00PM to 5:30PM
+#### Minutes
+* Decided that the Artist class, Admin class, and Customer class will all be replaced by a single User class
+
+
+
+
 
 
