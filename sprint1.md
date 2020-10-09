@@ -18,7 +18,7 @@
 * Agreed that domain models must be finalized as a team before assigning issues
 * Asked every member to present a suggestion domain model for the next meeting
 
-<br>
+
 ## Meeting 2
 **Attendees**: Matthias Arabian, Cesar Arnouk, David Deng, Jake Pogharian, Ibrahim Taseer
 #### Date: October 1st, 2020
@@ -29,7 +29,6 @@
 * Made key design decisions
 * Agreed to incorporate the domain model into UML Lab the next day
 
-<br>
 ## Meeting 2
 **Attendees**: Matthias Arabian, Cesar Arnouk, David Deng, Jake Pogharian, Ibrahim Taseer
 #### Date: October 1st, 2020
