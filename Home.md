@@ -1,5 +1,7 @@
 Welcome to the project-group-13 wiki!
 
+[Click here to see the team overview](Team)
+
 # TABLE OF CONTENTS
 
 
