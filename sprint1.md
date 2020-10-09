@@ -40,17 +40,26 @@
 ** Jake: Set up Travis CI
 
 ## Meeting 3
-**Attendees**: Matthias Arabian, Cesar Arnouk, Jake Pogharian, Ibrahim Taseer
+**Attendees**: Matthias Arabian, Cesar Arnouk, David Deng, Jake Pogharian, Ibrahim Taseer
 #### Date: October 5th, 2020
 #### Time: 4:00PM to 5:30PM
 #### Minutes
 * Decided that the Artist class, Admin class, and Customer class will all be replaced by a single User class
 * Assigned tasks as follows:
     - Matthias: Implement and test Persistence Layer for Cart class and Order class
-    - Cesar: Implement and test Persistence Layer for User class
+    - Cesar: Implement and test Persistence Layer for User class, general debug
     - David: Implement and test Persistence Layer for Payment class, document domain model design decisions
     - Jake: Implement and test Persistence Layer for Artwork class, Test Address class
-    - Ibrahim: Implement and test Persistence Layer for Shipment class
+    - Ibrahim: Implement and test Persistence Layer for Shipment class, Do use case diagrams
+* Decided that we will all work on the same branch, since the classes are interdependent
+* Approved the final domain model
+
+## Meeting 4
+**Attendees**: Matthias Arabian, Cesar Arnouk, Jake Pogharian, Ibrahim Taseer
+#### Date: October 9th, 2020
+#### Time: 4:00PM to 5:30PM
+#### Minutes
+* Approved the code and the documentation for submission
 
 
 
