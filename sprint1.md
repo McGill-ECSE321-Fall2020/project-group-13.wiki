@@ -35,9 +35,9 @@
 #### Time: 9:30PM to 10:30PM
 #### Minutes
 * Decided that basic configuration must be set up before further assignment of tasks
-** Jake: Set up Spring Boot and Gradle Project
-** Matthias: Set up UML Lab
-** Jake: Set up Travis CI
+    - Jake: Set up Spring Boot and Gradle Project
+    - Matthias: Set up UML Lab
+    - Cesar: Set up Travis CI
 
 ## Meeting 3
 **Attendees**: Matthias Arabian, Cesar Arnouk, David Deng, Jake Pogharian, Ibrahim Taseer
