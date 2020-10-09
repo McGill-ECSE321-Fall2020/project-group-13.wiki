@@ -7,7 +7,7 @@
 * Configured system to run with Spring Boot, Gradle, Travis CI, and Heroku
 * Set up initial GitHub Wiki and project backlog
 # Condensed Meeting Minutes
-*All meetings are virtual for this sprint.*
+*All meetings are virtual for this sprint. Work sessions where no notable decisions are made are not shown.*
 ## Meeting 1
 **Attendees**: Matthias Arabian, Cesar Arnouk, David Deng, Jake Pogharian, Ibrahim Taseer
 #### Date: September 29th, 2020
@@ -45,6 +45,13 @@
 #### Time: 4:00PM to 5:30PM
 #### Minutes
 * Decided that the Artist class, Admin class, and Customer class will all be replaced by a single User class
+* Assigned tasks as follows:
+    - Matthias: Implement and test Persistence Layer for Cart class and Order class
+    - Cesar: Implement and test Persistence Layer for User class
+    - David: Implement and test Persistence Layer for Payment class, document domain model design decisions
+    - Jake: Implement and test Persistence Layer for Artwork class, Test Address class
+    - Ibrahim: Implement and test Persistence Layer for Shipment class
+
 
 
 
