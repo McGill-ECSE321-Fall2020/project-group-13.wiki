@@ -18,7 +18,7 @@ Each requirement links to a corresponding Github issue.
 * (REQ 11) The online art marketplace shall allow customers to create a shopping cart for potential orders.
 
 ## Non-functional requirements
-* (REQ 12) The online art marketplace shall allow 20 users to browse simultaneously
-* (REQ 13) The online art marketplace shall be able to process up to 6 orders simultaneously.
+* (REQ 12) The online art marketplace shall allow at least 20 users to browse simultaneously
+* (REQ 13) The online art marketplace shall be able to process at least 6 orders simultaneously.
 * (REQ 14) The online art marketplace shall allow users to be able to use all features within 30 minutes of browsing.
 * (REQ 15) The online art marketplace shall successfully process an order 95% of the time.
