@@ -19,9 +19,9 @@ Each requirement links to a corresponding Github issue.
 
 * ([REQ 7](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/34)) The art marketplace system shall process user orders for artwork(s), within 5 seconds of checking-out their cart.
 * ([REQ 8](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/35)) The art marketplace system shall allow customers to view artist bios.
-* ([REQ 9](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/36)) The art marketplace system shall prioritize artwork available on the premises when displaying user search results.
-* ([REQ 10](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/37)) The art marketplace system shall calculate the commission split between the artist and gallery.
-* ([REQ 11](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/38)) The art marketplace system shall allow customers to add artworks to a shopping cart for potential orders.
+* ([REQ 9](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/36)) The art marketplace system shall first display artwork available on the premises when displaying user search results.
+* ([REQ 10](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/37)) The art marketplace system shall calculate the commission split between the artist and gallery, within 3 seconds of order submission.
+* ([REQ 11](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/38)) The art marketplace system shall allow customers to add at least 10 artworks to a shopping cart for potential orders.
 
 ## Non-functional requirements
 * ([REQ 12](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/39)) The art marketplace system shall allow up to 20 users to browse simultaneously
