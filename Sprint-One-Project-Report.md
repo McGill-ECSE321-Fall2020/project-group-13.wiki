@@ -31,7 +31,7 @@
 #### Date: September 29th, 2020
 #### Time: 9:00PM to 10:00PM
 #### Minutes
-* Determined the project scope by creating a Google Doc with the [[Project Requirements]]
+* Determined the project scope by creating a Google Doc with the [Project Requirement](Requirements)
 * Went through the project document and deliverable 1 instruction together as a team
 * Agreed that domain models must be finalized as a team before assigning issues
 * Asked every member to present a suggestion domain model for the next meeting
