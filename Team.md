@@ -12,7 +12,7 @@ We are 5 McGill University Students from the Faculty of Engineering
 | Jake Pogharian | [jakep13](https://github.com/jakep13) | Software Engineering | U3 |
 | Matthias Arabian | [Runtime-Learner](https://github.com/Runtime-Learner) | Computer Engineering |U2 |
 | Cesar Arnouk | [jakep13](https://github.com/jakep13) | Software Engineering |U2 |
-| David Deng | [jakep13](https://github.com/jakep13) | Computer Engineering |U2 |
+| David Deng | [jakep13](https://github.com/zhiyun-deng) | Computer Engineering |U2 |
 |Ibrahim  | [jakep13](https://github.com/jakep13) | Software Engineering |U3|
 
 
