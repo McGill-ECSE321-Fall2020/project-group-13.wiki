@@ -3,6 +3,9 @@
 
 **Scenario:** A customer is attempting to place an order for artwork
 
+- Actors: Customer (hereafter referred to as User), OAMS
+- Intention: The intention of the customer user is to purchase an artwork he likes featured on the site.
+
 **Pre-conditions**
 
 1. User has already created an account
