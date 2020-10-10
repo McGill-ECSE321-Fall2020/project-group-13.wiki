@@ -1,5 +1,5 @@
 # Project Requirements
-The project requirements are high-level specifications that guide the development of the online art marketplace. Functional requirements specify the behaviour of the system, while the non-functional requirements are system performance metrics that must be met. 
+The project requirements are high-level specifications that guide the development of the art marketplace system. Functional requirements specify the behaviour of the system, while the non-functional requirements are system performance metrics that must be met. 
 
 Each requirement links to a corresponding Github issue. 
 
@@ -9,7 +9,7 @@ Each requirement links to a corresponding Github issue.
 
 * ([REQ 2](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/29)) The art marketplace system shall allow users to create an account, within 5 seconds of submitting a valid username and password.
 
-* ([REQ 3](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/30)) The art marketplace system shall allow users to search for artwork based on Artist, Title and constraints on Price.
+* ([REQ 3](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/30)) The art marketplace system shall allow users to search for artwork based on Artist, Title, Art Medium, and constraints on Price.
 
 * ([REQ 4](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/31)) The art marketplace system shall allow users which are artists to add or remove artworks associated with their account, within 10 seconds of submitting such a request only if it is not part of any orders.
 
