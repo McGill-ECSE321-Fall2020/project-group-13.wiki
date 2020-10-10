@@ -21,7 +21,7 @@
 #### Date: September 29th, 2020
 #### Time: 9:00PM to 10:00PM
 #### Minutes
-* Determined the project scope by creating a Google Doc with the project requirements
+* Determined the project scope by creating a Google Doc with the [[Project Requirements]]
 * Went through the project document and deliverable 1 instruction together as a team
 * Agreed that domain models must be finalized as a team before assigning issues
 * Asked every member to present a suggestion domain model for the next meeting
@@ -34,7 +34,7 @@
 #### Minutes
 * Everyone presented his version of the domain model
 * Drafted a final domain model, basing mostly on the one presented by Cesar Arnouk
-* Made key design decisions
+* Made [key design decisions](Domain_Model)
 * Agreed to incorporate the domain model into UML Lab the next day
 
 ## Meeting 3
