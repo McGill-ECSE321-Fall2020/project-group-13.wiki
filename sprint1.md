@@ -47,10 +47,10 @@
     - Matthias: Set up UML Lab
     - Cesar: Set up Travis CI
 
-## Meeting 3
+## Meeting 4
 **Attendees**: Matthias Arabian, Cesar Arnouk, David Deng, Jake Pogharian, Ibrahim Taseer
 #### Date: October 5th, 2020
-#### Time: 4:00PM to 5:30PM
+#### Time: 4:00PM to 12:30AM
 #### Minutes
 * Decided that the Artist class, Admin class, and Customer class will all be replaced by a single User class
 * Assigned tasks as follows:
@@ -62,7 +62,7 @@
 * Decided that we will all work on the same branch, since the classes are interdependent
 * Approved the final domain model
 
-## Meeting 4
+## Meeting 5
 **Attendees**: Matthias Arabian, Cesar Arnouk, David Deng, Jake Pogharian, Ibrahim Taseer
 #### Date: October 9th, 2020
 #### Time: 4:00PM to 5:30PM
