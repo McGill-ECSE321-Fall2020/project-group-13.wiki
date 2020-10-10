@@ -204,3 +204,35 @@ Automatic selection of promoted artworks
 6.a The online marketplace could not update the database successfully
 
 * 6.a.1 The artist sees an error message.
+
+--------------------------------------------------
+
+### Login to User Account
+
+**Scenario:** As a user, I want to login to my account so that I can access the viewing system and my portal. 
+
+**Main success scenario**
+
+1. The user enters the username and password on a login page
+2. The user sends the information to the system to verify credentials.
+3. The user is directed to the portal.
+
+**Alternate scenarios**
+
+1.a. The user enters an incorrect password
+
+* 2.a.1. The system shows an error.
+
+* 2.a.2. Step 1 is repeated.
+
+* 2.a.3. The online marketplace creates a new artwork that can be queried by customers
+
+1.b The user chooses the "Forget password" option on the login page
+
+* 1.b.1. The system sends an email to the email address registered with the username
+
+    - 1.b.1a The user clicks on the link contained by the email within 30 minutes
+       * The user enters a new password
+       * Step 1 is repeated
+    - 1.b.1b The user fails to clicks on the link contained by the email within 30 minutes
+       * Step 1 is repeated
