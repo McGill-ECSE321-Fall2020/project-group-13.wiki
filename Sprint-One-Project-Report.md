@@ -3,10 +3,7 @@
 ## DELIVERABLE 1
 
 [Domain Model](Domain_Model)
-
 [Project Requirement](Requirements)
-<br>
-<br>
 [Use Cases](Use_Cases)
 
 
