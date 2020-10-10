@@ -2,7 +2,8 @@
 
 
 The following is a use case diagram with selected use cases. (view below for detailed use case)
-<br><br>![](https://github.com/McGill-ECSE321-Fall2020/project-group-13/blob/repositoryDAO/image/use%20case.png?raw=true)
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/52505145/95644516-2b668800-0a85-11eb-9b18-b2fdf7029c38.png">
 
 
 # Detailed Use Cases
