@@ -39,7 +39,7 @@ Postcondition (success): The order is successfully placed
 
 Postcondition (failure): The order is not successfully placed
 
----------------------
+--------------------------------------------
 
 ### Create Account
 
@@ -84,7 +84,7 @@ Post-condition: A new account is created for the user
 
 Pre-condition: No new account is create for the user
 
--------------
+----------------------------------------------------
 
 ### Search Marketplace
 
@@ -122,7 +122,7 @@ Database error
 
 **Post condition (failure):** The search fails and no search results are displayed to the user
 
-------------------------
+----------------------------------------------------
 
 ### Promote artwork
 
@@ -151,7 +151,7 @@ Automatic selection of promoted artworks
 
 **Post condition (success):** On premises artworks are displayed prominently to users visiting the online marketplace
 
-------------------------
+--------------------------------------------------
 
 ### Edit Artwork
 
