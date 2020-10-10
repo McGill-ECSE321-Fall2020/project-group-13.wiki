@@ -133,34 +133,6 @@ Database error
 
 **Post condition (failure):** The search fails and no search results are displayed to the user
 
-----------------------------------------------------
-
-### Promote artwork
-
-**Scenario:** The art gallery administrator wants to promote selected artworks on the main page of the website
-
-**Pre-condition:**
-
-1. There exist on premises artworks in the art marketplace database
-
-**Main flow**
-
-Manual selection of promoted artworks
-
-1. The admin selects the manual option of promotion
-2. The admin selects artwork to be promoted
-3. The system checks selected artworks to ensure they are available on premises
-4. Selected artworks are displayed on a banner near the top of the art marketplace
-
-**Alternate flows**
-
-Automatic selection of promoted artworks
-
-1. The admin selects the automatic option of promotion
-2. The system randomly selects artworks to be promoted
-3. Selected artworks are displayed on a banner near the top of the art marketplace
-
-**Post condition (success):** On premises artworks are displayed prominently to users visiting the online marketplace
 
 --------------------------------------------------
 
