@@ -11,7 +11,9 @@ Welcome to the project-group-13 wiki!
 [Domain Model](Domain_Model)
 
 [Project Requirement](Requirements)
-[Use Case Diagram](Use Case Diagram)
+<br>
+[[Use Case Diagrams]]
+<br>
 [Use Cases](Use_Cases)
 
 
