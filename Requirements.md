@@ -24,7 +24,10 @@ Each requirement links to a corresponding Github issue.
 * ([REQ 11](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/38)) The art marketplace system shall allow customers to add at least 10 artworks to a shopping cart for potential orders.
 
 ## Non-functional requirements
-* ([REQ 12](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/39)) The art marketplace system shall allow up to 20 users to browse simultaneously
-* ([REQ 13](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/40)) The art marketplace system shall be able to process up to 6 orders simultaneously.
+* ([REQ 12](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/39)) The art marketplace system shall allow at least 20 users to browse simultaneously
+
+* ([REQ 13](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/40)) The art marketplace system shall be able to process at least 6 orders simultaneously.
+
 * ([REQ 14](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/41)) The art marketplace system shall be capable of storing at least 50 artworks per artist user.
-* ([REQ 15](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/42)) The art marketplace system shall correctly process an order 95% of the time.
+
+* ([REQ 15](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/42)) The Art marketplace system shall be capable of storing at least 10 most recent previous orders per customer.
