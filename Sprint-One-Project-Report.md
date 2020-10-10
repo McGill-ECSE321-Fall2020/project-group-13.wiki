@@ -9,11 +9,11 @@
 ## Efforts Table
 | Name             | Contribution                                                                                                        | Hours |
 |------------------|---------------------------------------------------------------------------------------------------------------------|-------|
-| Matthias Arabian | Implement and test Persistence Layer for Cart class  and Order class; Set up UML Lab                                |       |
-| Cesar Arnouk     | Implement and test Persistence Layer  for User class; Set Up Travis CI                                              |       |
-| David Deng       | Implement and test Persistence Layer for  Payment class; document domain model design decisions; Create GitHub Wiki |       |
-| Jake Pogharian   | Implement and test Persistence Layer for Artwork  class; Test Address class; Set up Gradle and Spring Boot          |       |
-| Ibrahim Taseer   | Implement and test Persistence Layer for  Shipment class, Create use case diagrams                                  |       |
+| Matthias Arabian | Implement and test Persistence Layer for Cart class  and Order class; Set up UML Lab                                |  29  |
+| Cesar Arnouk     | Implement and test Persistence Layer  for User class; Set Up Travis CI                                              |  28 |
+| David Deng       | Implement and test Persistence Layer for  Payment class; document domain model design decisions; Create GitHub Wiki | 24  |
+| Jake Pogharian   | Implement and test Persistence Layer for Artwork  class; Test Address class; Set up Gradle and Spring Boot          |31 |
+| Ibrahim Taseer   | Implement and test Persistence Layer for  Shipment class, Create use case diagrams                                  | 25 |
 # Condensed Meeting Minutes
 *All meetings are virtual for this sprint. Work sessions where no notable decisions are made are not shown.*
 ## Meeting 1
