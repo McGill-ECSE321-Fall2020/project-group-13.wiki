@@ -12,7 +12,6 @@ Welcome to the project-group-13 wiki!
 
 [Project Requirement](Requirements)
 <br>
-[[Use Case Diagrams]]
 <br>
 [Use Cases](Use_Cases)
 
