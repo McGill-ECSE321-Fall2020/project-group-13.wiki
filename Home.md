@@ -19,4 +19,4 @@ Welcome to the project-group-13 wiki!
 
 ## SPRINT REPORTS
 
-[Sprint 1](Sprint-1-Project-Report)
+[Sprint 1](Sprint-One-Project-Report)
