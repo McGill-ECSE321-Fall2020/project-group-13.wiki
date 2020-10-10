@@ -10,3 +10,5 @@ Key decisions:
 <li> The system should contain shipment details and order status. This will be useful in later sprints for finite state machine implementations. 
 <li> It is not necessary that a payment be associated with each order, since one can place an order with a PaymentPending status while the payment information is not fully set up. 
 <li> We will allow artists to see a list of artworks they have sold, so artwork sold is not deleted from the database. Instead, it is simply marked as sold through an artworkSold attribute, and we will not display them to the public. 
+
+- The User class is capable of acting as both a customer and/or an artist. This allows Artists to purchase paintings from a same account as that where they publicize their art.
