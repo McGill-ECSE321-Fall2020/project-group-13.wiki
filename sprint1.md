@@ -63,7 +63,7 @@
 * Approved the final domain model
 
 ## Meeting 4
-**Attendees**: Matthias Arabian, Cesar Arnouk, Jake Pogharian, Ibrahim Taseer
+**Attendees**: Matthias Arabian, Cesar Arnouk, David Deng, Jake Pogharian, Ibrahim Taseer
 #### Date: October 9th, 2020
 #### Time: 4:00PM to 5:30PM
 #### Minutes
