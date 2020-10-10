@@ -7,8 +7,10 @@
 
 We are 5 McGill University Students from the Faculty of Engineering
 
-| Name.           | Github        |            Major | Year           |
+| Name           | Github        |            Major | Year           |
 | --------------- | --------------- | --------------- |-------------- |
-| Row 1 Column 1 | Row 1 Column 2 | Row 1 Column 3 |-------------- |
-| Row 2 Column 1 | Row 2 Column 2 | Row 2 Column 3 |-------------- |
-| Row 3 Column 1 | Row 3 Column 2 | Row 3 Column 3 |-------------- |
+| Jake Pogharian | [jakep13](https://github.com/jakep13) | Software Engineering | U3 |
+| Matthias Arabian | []() | Computer Engineering |U3 |
+| Cesar Arnouk | []() | Software Engineering |U3 |
+| David Deng | []() | Computer Engineering |U3 |
+|Ibrahim  | []() | Software Engineering |U3|
