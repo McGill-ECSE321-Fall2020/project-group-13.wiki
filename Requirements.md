@@ -13,7 +13,7 @@ Each requirement links to a corresponding Github issue.
 
 * ([REQ 4](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/31)) The art marketplace system shall allow users which are artists to add or remove artworks associated with their account, within 10 seconds of submitting such a request only if it is not part of any orders.
 
-* ([REQ 5](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/32)) The art marketplace system shall remove the work of art from the active marketplace once purchased.
+* ([REQ 5](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/32)) Upon purchase by a customer, the art marketplace system shall remove the work of art from the active marketplace within 1 second.
 
 * ([REQ 6](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/33)) The art marketplace system shall allow the customers to view descriptions and images of artwork available for purchase on the website, within at most 5 seconds of entering the main page.
 
