@@ -14,7 +14,6 @@ Welcome to the project-group-13 wiki!
 
 [Use Cases](Use_Cases)
 
-## TESTING REPORTS
 
 
 ## SPRINT REPORTS
