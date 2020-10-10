@@ -20,5 +20,5 @@ Each requirement links to a corresponding Github issue.
 ## Non-functional requirements
 * ([REQ 12](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/39)) The online art marketplace shall allow up to 20 users to browse simultaneously
 * ([REQ 13](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/40)) The online art marketplace shall be able to process up to 6 orders simultaneously.
-* ([REQ 14](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/41)) The online art marketplace shall allow users to be able to use all features within 30 minutes of browsing.
+* ([REQ 14](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/41)) The online art marketplace shall be capable of storing at least 50 artworks per artist user.
 * ([REQ 15](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/42)) The online art marketplace shall correctly process an order 95% of the time.
