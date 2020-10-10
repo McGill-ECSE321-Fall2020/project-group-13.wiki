@@ -58,7 +58,7 @@
     - Cesar: Implement and test Persistence Layer for User class, general debug
     - David: Implement and test Persistence Layer for Payment class, document domain model design decisions
     - Jake: Implement and test Persistence Layer for Artwork class, Test Address class
-    - Ibrahim: Implement and test Persistence Layer for Shipment class, Do use case diagrams
+    - Ibrahim: Implement and test Persistence Layer for Shipment class, Create use case diagrams
 * Decided that we will all work on the same branch, since the classes are interdependent
 * Approved the final domain model
 
