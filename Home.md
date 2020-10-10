@@ -12,7 +12,7 @@ Welcome to the project-group-13 wiki!
 
 [Project Requirement](Requirements)
 
-[Use Cases](Requirements)
+[Use Cases](Use_Cases)
 
 ## TESTING REPORTS
 
