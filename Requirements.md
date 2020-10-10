@@ -30,4 +30,4 @@ Each requirement links to a corresponding Github issue.
 
 * ([REQ 14](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/41)) The art marketplace system shall be capable of storing at least 50 artworks per artist user.
 
-* ([REQ 15](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/42)) The Art marketplace system shall be capable of storing at least 10 most recent previous orders per customer.
+* ([REQ 15](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/42)) The art marketplace system shall be capable of storing at least 10 most recent previous orders per customer.
