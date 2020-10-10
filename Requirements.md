@@ -13,7 +13,7 @@ Each requirement links to a corresponding Github issue.
 * ([REQ 6](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/33)) The online art marketplace shall allow the customers to view descriptions and images of artwork available for purchase on the website.
 * ([REQ 7](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/34)) The online art marketplace shall allow customers to place orders for artwork.
 * ([REQ 8](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/35)) The online art marketplace shall allow customers to view artist bios.
-* ([REQ 9](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/36)) The online art marketplace shall allow the admin to promote artwork available on the premises.
+* ([REQ 9](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/36)) The online art marketplace shall prioritize artwork available on the premises when displaying user search results.
 * ([REQ 10](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/37)) The online art marketplace shall calculate the commission split between the artist and gallery.
 * ([REQ 11](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/38)) The online art marketplace shall allow customers to add artworks to a shopping cart for potential orders.
 
