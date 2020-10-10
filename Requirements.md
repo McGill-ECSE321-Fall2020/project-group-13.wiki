@@ -10,7 +10,7 @@ Each requirement links to a corresponding Github issue.
 * ([REQ 3](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/30)) The online art marketplace shall allow users to search for artwork based on Artist, Title and constraints on Price.
 * ([REQ 4](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/31)) The online art marketplace shall allow artists to edit the works of art on their account to sell. 
 * ([REQ 5](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/32)) The online art marketplace shall remove the work of art from the active marketplace once purchased.
-* ([REQ 6](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/33)) The online art marketplace shall allow the customers to view descriptions and images of artwork available for purchase on the website.
+* ([REQ 6](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/33)) The online art marketplace shall allow the customers to view descriptions and images of artwork available for purchase on the website, within at most 5 seconds of entering the main page.
 * ([REQ 7](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/34)) The online art marketplace shall process user orders for artwork(s), within 5 seconds of checking-out their cart.
 * ([REQ 8](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/35)) The online art marketplace shall allow customers to view artist bios.
 * ([REQ 9](https://github.com/McGill-ECSE321-Fall2020/project-group-13/issues/36)) The online art marketplace shall prioritize artwork available on the premises when displaying user search results.
