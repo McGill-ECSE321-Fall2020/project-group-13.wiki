@@ -1,7 +1,7 @@
 # Detailed Use Cases
 ### Place artwork order
 
-**Scenario:** A customeris attempting to place an order for artwork
+**Scenario:** A customer is attempting to place an order for artwork
 
 **Pre-conditions**
 
