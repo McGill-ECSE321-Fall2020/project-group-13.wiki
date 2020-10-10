@@ -12,7 +12,7 @@
 
 **Main Flow**
 
-Delivery, no payment info, no address info
+User selects delivery option and there is no address or registration information associated with User Profile
 
 1. User fills cart with desired artwork
 2. User enters payment information
@@ -22,13 +22,13 @@ Delivery, no payment info, no address info
 
 **Alternative Flows**
 
-Pick up, no payment info, no address info
+User selects pickup option and there is no address or registration information associated with User Profile
 
 1. User fills cart with desired artwork
 2. User enters payment information
 3. User confirms order
 
-Delivery, payment info, address available
+User selects either delivery/pickup option and there is address or registration information associated with User Profile
 
 1. User fills cart with desired artwork
 2. User confirms order
