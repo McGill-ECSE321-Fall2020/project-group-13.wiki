@@ -197,7 +197,7 @@ Database error
 
 * 2.a.2. Step 1 is repeated.
 
-* 2.a.3. The online marketplace creates a new artwork that can be queried by customers
+
 
 1.b The user chooses the "Forget password" option on the login page
 
