@@ -1,4 +1,4 @@
-**Software Quality Assurance Plan**
+# **Software Quality Assurance Plan**
 
 **Objectives:**
 In this document we have defined our targeted coverage criteria. This includes the unit testing of all our service level methods, our controller methods and all other testable parts of software.
