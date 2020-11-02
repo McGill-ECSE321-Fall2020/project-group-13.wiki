@@ -24,6 +24,9 @@ We plan to write at least one test for each public service method. In accordance
 _User Tests_
 
 
+_User Service Tests_
+
+
 <table>
   <tr>
    <td>Method Tested
@@ -43,7 +46,6 @@ _User Tests_
    <td>User created
    </td>
    <td>
-OK
    </td>
   </tr>
   <tr>
@@ -51,10 +53,39 @@ OK
    </td>
    <td>With already existing username
    </td>
-   <td>Throw RegistrationException
+   <td>Throw RegistrationExceptionT
    </td>
    <td>
-OK
+   </td>
+  </tr>
+  <tr>
+   <td>createUser
+   </td>
+   <td>With empty password
+   </td>
+   <td>Throw RegistrationExceptionT
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>createUser
+   </td>
+   <td>With invalid email
+   </td>
+   <td>Throw RegistrationException
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>createUser
+   </td>
+   <td>With no username
+   </td>
+   <td>Throw RegistrationException
+   </td>
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -65,89 +96,106 @@ OK
    <td>Throw RegistrationException
    </td>
    <td>
-OK
-   </td>
-  </tr>
-  <tr>
-   <td>createUser
-   </td>
-   <td>With invalid email
-   </td>
-   <td>Throw RegistrationException
-   </td>
-   <td>
-OK
-   </td>
-  </tr>
-  <tr>
-   <td>createUser
-   </td>
-   <td>With no username
-   </td>
-   <td>Throw RegistrationException
-   </td>
-   <td>
-OK
    </td>
   </tr>
   <tr>
    <td>deleteUser
    </td>
-   <td>
+   <td>With valid parameters
    </td>
-   <td>
+   <td>Selected user deleted
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
    <td>getUserByUsername
    </td>
-   <td>
+   <td>With null username
    </td>
-   <td>
+   <td>Throws exception
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
    <td>editEmail
    </td>
-   <td>
+   <td>With valid parameters
    </td>
-   <td>
+   <td>Email successfully edited
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
    <td>login
    </td>
-   <td>
+   <td>With valid inputs
    </td>
-   <td>
+   <td>Successful login
    </td>
-   <td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>login
+   </td>
+   <td>With invalid password 
+   </td>
+   <td>Unsuccessful login, throws exception
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>resetPassword
+   </td>
+   <td>With valid parameters 
+   </td>
+   <td>Password reset
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>resetPassword
+   </td>
+   <td>With invalid user
+   </td>
+   <td>Nothing changed, throws exception
+   </td>
+   <td>OK
    </td>
   </tr>
   <tr>
    <td>editBio
    </td>
-   <td>
+   <td>With valid parameters
    </td>
-   <td>
+   <td>Bio changed 
    </td>
-   <td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>editBio
+   </td>
+   <td>With null user
+   </td>
+   <td>Throws exception
+   </td>
+   <td>OK
    </td>
   </tr>
   <tr>
    <td>editProfilePictureUrl
    </td>
-   <td>
+   <td>With valid input
    </td>
-   <td>
+   <td>Url changed 
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -173,7 +221,7 @@ OK
 </table>
 
 
-_Artwork Tests_
+_Artwork Service Tests_
 
 
 <table>
@@ -210,11 +258,11 @@ _Artwork Tests_
   <tr>
    <td>createArtwork
    </td>
-   <td>With Invalid artist
+   <td>With invalid artist
    </td>
-   <td>
+   <td>Throw IllegalArgumentException
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -230,7 +278,7 @@ _Artwork Tests_
   <tr>
    <td>deleteArtworkById
    </td>
-   <td>
+   <td>With valid ID
    </td>
    <td>
    </td>
@@ -240,37 +288,107 @@ _Artwork Tests_
   <tr>
    <td>getArtworkById
    </td>
-   <td>
+   <td>With valid ID
    </td>
-   <td>
+   <td>Returns artwork
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
    <td>getArtworksOfArtist
    </td>
-   <td>
+   <td>With valid artist
    </td>
-   <td>
+   <td>Return set of artworks of an artist
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
-   <td>editArtwork_{attribute}
+   <td>editArtwork_dimension
    </td>
-   <td>
+   <td>Valid dimensions
    </td>
-   <td>
+   <td>Dimensions successfully changed
    </td>
-   <td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>editArtwork_date
+   </td>
+   <td>Valid date
+   </td>
+   <td>Date successfully changed
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>editArtwork_collection
+   </td>
+   <td>Valid collection
+   </td>
+   <td>Collection successfully changed 
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>editArtwork_title
+   </td>
+   <td>Valid title string 
+   </td>
+   <td>Title successfully changed
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>editArtwork_worth
+   </td>
+   <td>Valid worth double
+   </td>
+   <td>Worth successfully changed
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>editArtwork_isOnPremise
+   </td>
+   <td>Valid boolean
+   </td>
+   <td>isOnPremise boolean successfully changed
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>editArtwork_medium
+   </td>
+   <td>Valid string
+   </td>
+   <td>Medium successfully changed
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>editArtwork_isSold
+   </td>
+   <td>Valid boolean
+   </td>
+   <td>isSold boolean changed
+   </td>
+   <td>OK
    </td>
   </tr>
 </table>
 
 
-_Payment Tests_
+_Payment Service Tests_
 
 
 <table>
@@ -367,7 +485,7 @@ _Payment Tests_
 </table>
 
 
-_Cart Tests_
+_Cart Service Tests_
 
 
 <table>
@@ -375,8 +493,6 @@ _Cart Tests_
    <td>Method Tested
    </td>
    <td>Condition
-   </td>
-   <td>Result
    </td>
    <td>Expected 
    </td>
@@ -386,31 +502,35 @@ _Cart Tests_
   <tr>
    <td>createCart
    </td>
-   <td>
+   <td>With single valid artwork
    </td>
-   <td>
+   <td>Cart initialized containing one artwork
    </td>
-   <td>
+   <td>OK
    </td>
-   <td>
+  </tr>
+  <tr>
+   <td>createCart
+   </td>
+   <td>With null user
+   </td>
+   <td>Throw Exception
+   </td>
+   <td>OK
    </td>
   </tr>
   <tr>
    <td>getCart
    </td>
-   <td>
+   <td>With valid ID
    </td>
-   <td>
+   <td>Return cart
    </td>
-   <td>
-   </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
    <td>getCartFromUser
-   </td>
-   <td>
    </td>
    <td>
    </td>
@@ -428,13 +548,9 @@ _Cart Tests_
    </td>
    <td>
    </td>
-   <td>
-   </td>
   </tr>
   <tr>
    <td>removeFromCart
-   </td>
-   <td>
    </td>
    <td>
    </td>
@@ -446,13 +562,21 @@ _Cart Tests_
   <tr>
    <td>addToCart
    </td>
-   <td>
+   <td>Multiple valid artworks 
    </td>
-   <td>
+   <td>Artworks added to cart
    </td>
-   <td>
+   <td>OK
    </td>
-   <td>
+  </tr>
+  <tr>
+   <td>addToCart
+   </td>
+   <td>Multiple artworks, invalid user
+   </td>
+   <td>Throw exception
+   </td>
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -464,13 +588,11 @@ _Cart Tests_
    </td>
    <td>
    </td>
-   <td>
-   </td>
   </tr>
 </table>
 
 
-_Order Tests_
+_Order Service Tests_
 
 
 <table>
@@ -607,7 +729,7 @@ _Order Tests_
 </table>
 
 
-_Address Tests_
+_Address Service Tests_
 
 
 <table>
@@ -744,7 +866,7 @@ _Address Tests_
 </table>
 
 
-_Shipment Tests_
+_Shipment Service Tests_
 
 
 <table>
@@ -929,7 +1051,6 @@ _Shipment Tests_
    </td>
   </tr>
 </table>
-
 
 _Controller Testing_
 
