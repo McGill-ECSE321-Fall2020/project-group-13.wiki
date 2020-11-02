@@ -24,7 +24,7 @@ We plan to write at least one test for each public service method. In accordance
 _User Tests_
 
 
-_User Service Tests_
+_User Tests_
 
 
 <table>
@@ -99,6 +99,7 @@ OK
    <td>Throw RegistrationException
    </td>
    <td>
+OK
    </td>
   </tr>
   <tr>
@@ -224,7 +225,7 @@ OK
 </table>
 
 
-_Artwork Service Tests_
+_Artwork Tests_
 
 
 <table>
@@ -391,7 +392,7 @@ _Artwork Service Tests_
 </table>
 
 
-_Payment Service Tests_
+_Payment Tests_
 
 
 <table>
@@ -488,7 +489,7 @@ _Payment Service Tests_
 </table>
 
 
-_Cart Service Tests_
+_Cart Tests_
 
 
 <table>
@@ -595,7 +596,7 @@ _Cart Service Tests_
 </table>
 
 
-_Order Service Tests_
+_Order Tests_
 
 
 <table>
@@ -732,7 +733,7 @@ _Order Service Tests_
 </table>
 
 
-_Address Service Tests_
+_Address Tests_
 
 
 <table>
@@ -869,7 +870,7 @@ _Address Service Tests_
 </table>
 
 
-_Shipment Service Tests_
+_Shipment Tests_
 
 
 <table>
