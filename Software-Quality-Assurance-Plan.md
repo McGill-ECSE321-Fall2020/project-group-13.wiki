@@ -9,7 +9,7 @@ In line with what was learned in class and tutorials, we are using the JUnit 5 f
 **Test Coverage Criteria:**
 In order to balance time efficiency with test completeness, we aimed for a line coverage of 70% and a method coverage of 95%. 
 
-**Unit Testing Plan**
+# **Unit Testing Plan**
 
 _Service Class Testing_
 
