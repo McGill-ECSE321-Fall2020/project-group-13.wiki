@@ -20,4 +20,5 @@ Welcome to the project-group-13 wiki!
 ## SPRINT REPORTS
 
 [Sprint 1](sprint1)
+<br><br>
 [Sprint 2](Sprint2)
