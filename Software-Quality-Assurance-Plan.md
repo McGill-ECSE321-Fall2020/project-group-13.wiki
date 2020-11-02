@@ -43,6 +43,7 @@ _User Service Tests_
    <td>User created
    </td>
    <td>
+OK
    </td>
   </tr>
   <tr>
@@ -50,9 +51,10 @@ _User Service Tests_
    </td>
    <td>With already existing username
    </td>
-   <td>Throw RegistrationExceptionT
+   <td>Throw RegistrationException
    </td>
    <td>
+OK
    </td>
   </tr>
   <tr>
@@ -60,9 +62,10 @@ _User Service Tests_
    </td>
    <td>With empty password
    </td>
-   <td>Throw RegistrationExceptionT
+   <td>Throw RegistrationException
    </td>
    <td>
+OK
    </td>
   </tr>
   <tr>
@@ -70,9 +73,10 @@ _User Service Tests_
    </td>
    <td>With invalid email
    </td>
-   <td>Throw RegistrationExceptionT
+   <td>Throw RegistrationException
    </td>
    <td>
+OK
    </td>
   </tr>
   <tr>
@@ -83,6 +87,7 @@ _User Service Tests_
    <td>Throw RegistrationExceptionT
    </td>
    <td>
+OK
    </td>
   </tr>
   <tr>
