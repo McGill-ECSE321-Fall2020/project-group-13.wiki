@@ -6,7 +6,7 @@ Welcome to the project-group-13 wiki!
 
 
 
-## DELIVERABLE 1
+## PROJECT OVERVIEW
 
 [Domain Model](Domain_Model)
 
@@ -20,3 +20,4 @@ Welcome to the project-group-13 wiki!
 ## SPRINT REPORTS
 
 [Sprint 1](sprint1)
+[Sprint 2](Sprint2)
