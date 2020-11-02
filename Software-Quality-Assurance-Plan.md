@@ -11,7 +11,7 @@ In order to balance time efficiency with test completeness, we aimed for a line 
 
 # **Unit Testing Plan**
 
-_Service Class Testing_
+_Class Testing_
 
 In order to simplify testing and aid simultaneous work, we created a separate service class for each object in our domain model.
 
@@ -21,7 +21,7 @@ We are following a white box testing, since generally the tests for each class a
 
 Plan: write at least one test for each public service method. In accordance with general testing philosophy, if the service merely calls a DAO layer method (previously tested), then the service itself is not tested. 
 
-_User Service Tests_
+_User Tests_
 
 
 <table>
@@ -173,7 +173,7 @@ OK
 </table>
 
 
-_Artwork Service Tests_
+_Artwork Tests_
 
 
 <table>
@@ -270,7 +270,7 @@ _Artwork Service Tests_
 </table>
 
 
-_Payment Service Tests_
+_Payment Tests_
 
 
 <table>
@@ -367,7 +367,7 @@ _Payment Service Tests_
 </table>
 
 
-_Cart Service Tests_
+_Cart Tests_
 
 
 <table>
@@ -470,7 +470,7 @@ _Cart Service Tests_
 </table>
 
 
-_Order Service Tests_
+_Order Tests_
 
 
 <table>
@@ -607,7 +607,7 @@ _Order Service Tests_
 </table>
 
 
-_Address Service Tests_
+_Address Tests_
 
 
 <table>
@@ -744,7 +744,7 @@ _Address Service Tests_
 </table>
 
 
-_Shipment Service Tests_
+_Shipment Tests_
 
 
 <table>
