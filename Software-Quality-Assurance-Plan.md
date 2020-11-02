@@ -84,7 +84,7 @@ OK
    </td>
    <td>With no username
    </td>
-   <td>Throw RegistrationExceptionT
+   <td>Throw RegistrationException
    </td>
    <td>
 OK
