@@ -9,11 +9,11 @@
 ## Efforts Table
 | Name             | Contribution                                                                                                        | Hours |
 |------------------|---------------------------------------------------------------------------------------------------------------------|-------|
-| Matthias Arabian | Created integration test; Order and Cart Services and Controller,                             |  29|
-| Cesar Arnouk     | Created shipment and Artwork services and Controller;                                             |  33|
-| David Deng       | Created Payment Services and Controller; Wrote unit test for Payment, Order,and Shipment | 33 |
-| Jake Pogharian   | Created User services and controller code; Wrote unit tests; Revised unit tests       |32|
-| Ibrahim Taseer   | Software Quality Plan and unit tests for Artwork                           | 33|
+| Matthias Arabian | Created integration test; Order and Cart Services and Controller,                             |  27|
+| Cesar Arnouk     | Created shipment and Artwork services and Controller;                                             |  29|
+| David Deng       | Created Payment Services and Controller; Wrote unit test for Payment, Order,and Shipment | 28|
+| Jake Pogharian   | Created User services and controller code; Wrote unit tests; Revised unit tests       |27|
+| Ibrahim Taseer   | Software Quality Plan and unit tests for Artwork                           | 25|
 # Condensed Meeting Minutes
 *All meetings are virtual for this sprint. Work sessions where no notable decisions are made are not shown.*
 ## Meeting 1
