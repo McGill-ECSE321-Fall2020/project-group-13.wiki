@@ -19,7 +19,7 @@ This simplified testing as we could easily test each service class separately us
 
 We are following a white box testing, since generally the tests for each class are mostly written by the same people who are writing the service methods.
 
-Plan: write at least one test for each public service method. In accordance with general testing philosophy, if the service merely calls a DAO layer method (previously tested), then the service itself is not tested. 
+We plan to write at least one test for each public service method. In accordance with general testing philosophy, if the service merely calls a DAO layer method (previously tested), **then the service itself is not tested.** 
 
 _User Tests_
 
