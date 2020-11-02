@@ -46,6 +46,7 @@ _User Service Tests_
    <td>User created
    </td>
    <td>
+OK
    </td>
   </tr>
   <tr>
@@ -56,6 +57,7 @@ _User Service Tests_
    <td>Throw RegistrationExceptionT
    </td>
    <td>
+OK
    </td>
   </tr>
   <tr>
@@ -66,6 +68,7 @@ _User Service Tests_
    <td>Throw RegistrationExceptionT
    </td>
    <td>
+OK
    </td>
   </tr>
   <tr>
