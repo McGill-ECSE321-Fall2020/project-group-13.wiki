@@ -1,11 +1,10 @@
 **Software Quality Assurance Plan**
 
-** \
-Objectives: **In this document we have defined our targeted coverage criteria. This includes the unit testing of all our service level methods, our controller methods and all other testable parts of software.
+**Objectives:**In this document we have defined our targeted coverage criteria. This includes the unit testing of all our service level methods, our controller methods and all other testable parts of software.
 
-**Testing Framework: **In line with what was learned in class and tutorials, we are using the JUnit 5 framework to do our unit tests for each of our methods. 
+**Testing Framework:**In line with what was learned in class and tutorials, we are using the JUnit 5 framework to do our unit tests for each of our methods. 
 
-**Test Coverage Criteria: **In order to balance time efficiency with test completeness, we aimed for a line coverage of 70% and a method coverage of 95%. 
+**Test Coverage Criteria:**In order to balance time efficiency with test completeness, we aimed for a line coverage of 70% and a method coverage of 95%. 
 
 **Unit Testing Plan**
 
