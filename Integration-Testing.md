@@ -1,1 +1,1 @@
-## 
+## In order to perform integration testing, our script runs through all our RESTful services methods and prints the return objects.
