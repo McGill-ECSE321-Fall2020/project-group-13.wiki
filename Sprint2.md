@@ -65,7 +65,7 @@
 ## Meeting 5
 **Attendees**: Matthias Arabian, Cesar Arnouk, David Deng, Jake Pogharian, Ibrahim Taseer
 #### Date: November 1st, 2020
-#### Time: 4:00PM to 5:30PM
+#### Time: 4:00PM to 11:30PM
 #### Minutes
 * Approved the code and the documentation for submission
 
