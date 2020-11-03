@@ -25,7 +25,7 @@
 | GET  | /user/{username}/orders  | Get list of all orders associated with user  | @PathVariable String username  | list of orders  |
 | GET  | /user/{username}/orders/most-recent  | Get most recent order made by user  | @PathVariable String username  | Order |
 | GET  | /user/{username}/order/{orderId}  | Get order with ID orderId  | @PathVariableInteger orderId, @PathVariable String username  | Order |
-| DELETE  | /user/{username}/delete/order/{orderId}  | Delete order wiht ID orderId associated with user  | @PathVariable  String username, @PathVariable Integer orderId | _**String**_ |
+| DELETE  | /user/{username}/delete/order/{orderId}  | Delete order with ID orderId associated with user  | @PathVariable  String username, @PathVariable Integer orderId | _**String**_: _"Success!"_ if succeeds.  _"Cannot delete order: " + error_ if fails |
 
 # Shipment
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
@@ -47,7 +47,7 @@
 | PUT  | /user/{username}/edit+/cart  | Add artwork to cart associated to user. Create a cart if user does not have one  | @PathVariable String username, @RequestParam Integer artid | Updated Cart |
 | GET  | /user/{username}/cart/{cartId}  | Get cart associated to user with ID cartID  | @PathVariable Integer cartId, @PathVariable String username   | Cart |
 | GET  | /user/{username}/cart   | Get cart of user  | @PathVariable String username  |  Cart |
-| DELETE  | /user/{username}/delete/cart/{cartId}  | Delete cart with ID cartId associated with user  | @PathVariable String username, @PathVariable Integer cartId | _**String**_  |
+| DELETE  | /user/{username}/delete/cart/{cartId}  | Delete cart with ID cartId associated with user  | @PathVariable String username, @PathVariable Integer cartId | _**String**_: _"Success!"_ if succeeds.  _"Cannot delete order: " + error_ if fails  |
 | PUT  | /user/{username}/edit-/cart  | Remove artwork from cart  | @PathVariable String username, @RequestParam Integer artid | Updated Cart |
 
 # Artwork
