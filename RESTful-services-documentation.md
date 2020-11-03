@@ -53,7 +53,7 @@
 # Artwork
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
 |---|---|---|---|---|
-| POST  | /artwork/new  |   | @RequestParam String title, @RequestParam String[] artist , @RequestParam double worth  | ArtworkDto  |
-| GET  | artwork/{artId}  |   | @PathVariable Integer artId | ArtworkDto  |
-| DELETE  | artwork/{artId}/delete   |   | @PathVariable Integer artId | boolean  |
-| PUT  | /artwork/{id}/update  |   | @PathVariable Integer id, @RequestParam(name="description", required=false  |  ArtworkDto |
+| POST  | /artwork/new  | Create a new artwork with the parameters given  | @RequestParam String title, @RequestParam String[] artist , @RequestParam double worth  | Artwork |
+| GET  | artwork/{artId}  | Get artwork with ID artId | @PathVariable Integer artId | Artwork |
+| DELETE  | artwork/{artId}/delete   |  Delete artwork with ID artId | @PathVariable Integer artId | boolean. **true** if successful. **false** otherwise |
+| PUT  | /artwork/{id}/update  | Update artwork with ID id using the parameters given  | @PathVariable Integer id, @RequestParam(name="description", required=false  |  updated Artwork |
