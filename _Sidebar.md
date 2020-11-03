@@ -1,4 +1,4 @@
-# [Team](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/Team)
+# [Team Overview](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/Team)
 
 # Domain model and Requirements
 ### [Domain Model](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/Domain_Model)
