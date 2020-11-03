@@ -8,11 +8,11 @@
 # Payment
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
 |---|---|---|---|---|
-| POST  | /order/{orderId}/pay  |   | @PathVariable("orderId") int orderId, @RequestBody Payment payment  | PaymentDto  |
-| GET  | /payments/gallery  |   | @RequestParam @DateTimeFormat(iso = DateTimeFormat.ISO.DATE) java.util.Date date  | double  |
-| GET  | /payments/{user}/customer  |   |@PathVariable("user") String username   | Set<PaymentDto>  |
-| GET  | /payments/{artist}/artist  |   | @PathVariable("artist") String username  | Set<PaymentDto>  |
-| GET  | /payments/{id}  |   | @PathVariable("id") Integer id  | PaymentDto  |
+| POST  | /order/{orderId}/pay  | Create a new payment and link it to the order with id orderId  | @PathVariable("orderId") int orderId, @RequestBody Payment payment  | Serialized payment object |
+| GET  | /payments/gallery  | Calculate the commission made by the art gallery since the given date  | @RequestParam @DateTimeFormat(iso = DateTimeFormat.ISO.DATE) java.util.Date date  | Commission made (USD) double  |
+| GET  | /payments/{user}/customer  |  Get the payments made by a user |@PathVariable("user") String username   | Set of payments made by user  |
+| GET  | /payments/{artist}/artist  | Get the payments made to an artist  | @PathVariable("artist") String username  | Set of payments made to artist  |
+| GET  | /payments/{id}  | Get a payment from a payment ID  | @PathVariable("id") Integer id  | Serialized payment object corresponding to the id given|
 
 # Order
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
