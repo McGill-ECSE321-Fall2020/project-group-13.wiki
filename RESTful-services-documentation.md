@@ -41,11 +41,11 @@
 # Cart
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
 |---|---|---|---|---|
-| PUT  | /user/{username}/edit+/cart  |   | @PathVariable String username, @RequestParam Integer artid| CartDto  |
-| GET  | /user/{username}/cart/{cartId}  |   | @PathVariable Integer cartId, @PathVariable String username   | CartDto  |
-| GET  | /user/{username}/cart   |   | @PathVariable String username  |  CartDto |
-| DELETE  | /user/{username}/delete/cart/{cartId}  |   | @PathVariable String username, @PathVariable Integer cartId | String  |
-| PUT  | /user/{username}/edit-/cart  |   | @PathVariable String username, @RequestParam Integer artid | CartDto  |
+| PUT  | /user/{username}/edit+/cart  | Add artwork to cart associated to user. Create a cart if user does not have one  | @PathVariable String username, @RequestParam Integer artid | Updated Cart |
+| GET  | /user/{username}/cart/{cartId}  | Get cart associated to user with ID cartID  | @PathVariable Integer cartId, @PathVariable String username   | Cart |
+| GET  | /user/{username}/cart   | Get cart of user  | @PathVariable String username  |  Cart |
+| DELETE  | /user/{username}/delete/cart/{cartId}  | Delete cart with ID cartId associated with user  | @PathVariable String username, @PathVariable Integer cartId | _**String**_  |
+| PUT  | /user/{username}/edit-/cart  | Remove artwork from cart  | @PathVariable String username, @RequestParam Integer artid | Updated Cart |
 
 # Artwork
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
