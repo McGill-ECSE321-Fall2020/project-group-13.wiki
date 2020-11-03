@@ -1,3 +1,6 @@
+
+## Jump to:
+| [User](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/RESTful-services-documentation#user)  | [Payment](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/RESTful-services-documentation#payment)  | [Order](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/RESTful-services-documentation#order)  | [Shipment](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/RESTful-services-documentation#shipment)  | [Address](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/RESTful-services-documentation#address)  | [Cart](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/RESTful-services-documentation#cart)  | [Artwork](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/RESTful-services-documentation#artwork)  |
 # User
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
 |---|---|---|---|---|
