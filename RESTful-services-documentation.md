@@ -27,7 +27,7 @@
 # Shipment
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
 |---|---|---|---|---|
-| POST  | /order/{id}/shipping  |   | @PathVariable int id, @RequestParam int address, @RequestBody Shipment shipment  | Serialized shipment object |
+| POST  | /order/{id}/shipping  | Create a new shipment and link it to the order with id orderId  | @PathVariable int id, @RequestParam int address, @RequestBody Shipment shipment  | Serialized shipment object |
 | GET  | /user/{username}/shipments  | Get all shipments linked to user  | @PathVariable String username  | List of shipments  |
 |  GET | /order/{id}/shipment  |  Get shipment of order | @PathVariable int id| Serialized shipment object  |
 
