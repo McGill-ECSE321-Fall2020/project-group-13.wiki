@@ -21,6 +21,7 @@ We are following a white box testing, since generally the tests for each class a
 
 We plan to write at least one test for each public service method. In accordance with general testing philosophy, if the service merely calls a DAO layer method (previously tested), **then the service itself is not tested.** 
 
+_User Tests - 53.6% Coverage_
 
 <table>
   <tr>
