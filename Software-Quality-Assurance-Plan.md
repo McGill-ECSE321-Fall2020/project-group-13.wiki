@@ -7,7 +7,7 @@ In this document we have defined our targeted coverage criteria. This includes t
 In line with what was learned in class and tutorials, we are using the JUnit 5 framework to do our unit tests for each of our methods. 
 
 **Test Coverage Criteria:**
-In order to balance time efficiency with test completeness, we aimed for a line coverage of 70% and a method coverage of 95%. 
+In order to balance time efficiency with test completeness, we aimed for a line coverage of 85% and a method coverage of 95%. 
 
 # **Unit Testing Plan**
 
@@ -21,7 +21,7 @@ We are following a white box testing, since generally the tests for each class a
 
 We plan to write at least one test for each public service method. In accordance with general testing philosophy, if the service merely calls a DAO layer method (previously tested), **then the service itself is not tested.** 
 
-_User Tests - 53.6% Coverage_
+_User Tests - 88% Coverage_
 
 <table>
   <tr>
@@ -237,7 +237,7 @@ _User Tests - 53.6% Coverage_
 </table>
 
 
-_Artwork Tests - 78.5% Coverage_
+_Artwork Tests - 97% Coverage_
 
 
 <table>
@@ -491,7 +491,7 @@ _Payment Tests - 87.7% Coverage_
 </table>
 
 
-_Cart Service Tests - 75% Coverage_
+_Cart Service Tests - 94% Coverage_
 
 
 <table>
@@ -668,7 +668,7 @@ _Cart Service Tests - 75% Coverage_
 </table>
 
 
-_Order Tests - 87.2% Coverage_
+_Order Tests - 86% Coverage_
 
 
 <table>
@@ -875,7 +875,7 @@ _Order Tests - 87.2% Coverage_
 </table>
 
 
-_Address Tests - 77.7% Coverage_
+_Address Tests - 96% Coverage_
 
 
 <table>
@@ -1012,7 +1012,7 @@ _Address Tests - 77.7% Coverage_
 </table>
 
 
-_Shipment Tests - 83.5% Coverage_
+_Shipment Tests - 92% Coverage_
 
 
 <table>
@@ -1207,3 +1207,5 @@ _Shipment Tests - 83.5% Coverage_
    </td>
   </tr>
 </table> 
+**Static QA:**
+Our team follows a mix of traditional and modern code review process. Two members are in the Unit Test and Service team. Two other members are in the Controller methods and REST API team. After one member finishes working his share of code, he pushes the code to Github, and the code is reviewed by the other member in charge of that part of the code. The feedbacks are relayed to the author by a meeting. 
