@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | POST  | /newuser  | Create a new user with the username and password given as parameters  | @RequestParam String username, @RequestParam String email, @RequestParam String password  | User |
 | DELETE  | /user/{username}/delete  | Deletes the user whose username is given  | @PathVariable String username | **true** if the user was properly deleted. **false** otherwise|
-| PUT  | /user/{username}/edit  | Edit user attributes based on parameters given  | @PathVariable String username, @RequestBody User user  |  User with update attributes |
+| PUT  | /user/{username}/edit  | Edit user attributes based on parameters given  | @PathVariable String username, @RequestBody User user  |  User with updated attributes |
 
 # Payment
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
