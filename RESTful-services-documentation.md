@@ -1,9 +1,9 @@
 # User
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
 |---|---|---|---|---|
-| POST  | /newuser  |   | @RequestParam(name = "username") String username, @RequestParam(name = "email") String email, @RequestParam(name = "password") String password  | UserDto  |
-| DELETE  | /user/{username}/delete  |   | @PathVariable("username") String username | boolean  |
-| PUT  | /user/{username}/edit  |   | @PathVariable("username") String username, @RequestBody User user  |  UserDto |
+| POST  | /newuser  | Create a new user with the username and password given as parameters  | @RequestParam String username, @RequestParam String email, @RequestParam String password  | serialized User object |
+| DELETE  | /user/{username}/delete  | Deletes the user whose username is given  | @PathVariable String username | **true** if the user was properly deleted. **false** otherwise|
+| PUT  | /user/{username}/edit  | Edit user attributes based on parameters given  | @PathVariable String username, @RequestBody User user  |  serialized User object with updated attributes |
 
 # Payment
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
