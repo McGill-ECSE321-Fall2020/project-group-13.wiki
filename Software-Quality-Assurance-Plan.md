@@ -22,9 +22,6 @@ We are following a white box testing, since generally the tests for each class a
 We plan to write at least one test for each public service method. In accordance with general testing philosophy, if the service merely calls a DAO layer method (previously tested), **then the service itself is not tested.** 
 
 
-_User Tests_
-
-
 <table>
   <tr>
    <td>Method Tested
@@ -43,8 +40,7 @@ _User Tests_
    </td>
    <td>User created
    </td>
-   <td>
-OK
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -52,10 +48,9 @@ OK
    </td>
    <td>With already existing username
    </td>
-   <td>Throw RegistrationExceptionT
+   <td>Throw RegistrationException
    </td>
-   <td>
-OK
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -63,10 +58,9 @@ OK
    </td>
    <td>With empty password
    </td>
-   <td>Throw RegistrationExceptionT
+   <td>Throw RegistrationException
    </td>
-   <td>
-OK
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -96,8 +90,7 @@ OK
    </td>
    <td>Throw RegistrationException
    </td>
-   <td>
-OK
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -106,6 +99,26 @@ OK
    <td>With valid parameters
    </td>
    <td>Selected user deleted
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>deleteUser
+   </td>
+   <td>With null user
+   </td>
+   <td>Throw exception
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>getUserByUsername
+   </td>
+   <td>With valid parameters 
+   </td>
+   <td>Returns user with given username
    </td>
    <td>OK
    </td>
@@ -201,29 +214,29 @@ OK
    </td>
   </tr>
   <tr>
-   <td>createToken
+   <td>editEmail
    </td>
-   <td>
+   <td>With valid email
    </td>
-   <td>
+   <td>Email changed 
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
-   <td>generateRandomPassword
+   <td>editEmail
    </td>
-   <td>
+   <td>WIth invalid email
    </td>
-   <td>
+   <td>Throw Exception
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
 </table>
 
 
-_Artwork Tests_
+_Artwork Tests - 78.5% Coverage_
 
 
 <table>
@@ -268,23 +281,23 @@ _Artwork Tests_
    </td>
   </tr>
   <tr>
-   <td>deleteArtwork
+   <td>createArtwork
    </td>
-   <td>
+   <td>With invalid artist name
    </td>
-   <td>
+   <td>Throw IllegalArgumentException
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
-   <td>deleteArtworkById
+   <td>deleteArtwork
    </td>
-   <td>With valid ID
+   <td>With valid parameters
    </td>
-   <td>
+   <td>Deletes selected artwork
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -390,7 +403,7 @@ _Artwork Tests_
 </table>
 
 
-_Payment Tests_
+_Payment Tests - 87.7% Coverage_
 
 
 <table>
@@ -457,37 +470,27 @@ _Payment Tests_
   <tr>
    <td>getPaymentsForCustomer
    </td>
-   <td>
+   <td>With valid inputs
    </td>
-   <td>
+   <td>Get payments associated to given customer
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
    <td>getPaymentsForArtist
    </td>
-   <td>
+   <td>With valid inputs
    </td>
-   <td>
+   <td>Get payments associated to given artist
    </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>getPayment
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
+   <td>OK
    </td>
   </tr>
 </table>
 
 
-_Cart Tests_
+_Cart Service Tests - 75% Coverage_
 
 
 <table>
@@ -507,6 +510,46 @@ _Cart Tests_
    <td>With single valid artwork
    </td>
    <td>Cart initialized containing one artwork
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>createCart
+   </td>
+   <td>With single invalid artwork
+   </td>
+   <td>Throw Exception
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>createCart 
+   </td>
+   <td>With null artwork
+   </td>
+   <td>Throw Exception
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>createCart
+   </td>
+   <td>With null user, set of artwork
+   </td>
+   <td>Throw Exception
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>createCart
+   </td>
+   <td>With valid user, ser of artwork
+   </td>
+   <td>Cart initialized with set of artwork
    </td>
    <td>OK
    </td>
@@ -534,31 +577,71 @@ _Cart Tests_
   <tr>
    <td>getCartFromUser
    </td>
-   <td>
+   <td>With valid parameters
    </td>
-   <td>
+   <td>Get cart of user
    </td>
-   <td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>getCartFromUser
+   </td>
+   <td>With invalid user
+   </td>
+   <td>Throw Exception
+   </td>
+   <td>OK
    </td>
   </tr>
   <tr>
    <td>deleteCart
    </td>
-   <td>
+   <td>With valid parameters
    </td>
-   <td>
+   <td>Delete cart 
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
    <td>removeFromCart
    </td>
-   <td>
+   <td>Remove single artwork
    </td>
-   <td>
+   <td>Removes artwork from cart
    </td>
-   <td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>removeFromCart
+   </td>
+   <td>Remove set of artwork
+   </td>
+   <td>Removes set of artwork from cart
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>removeFromCart
+   </td>
+   <td>With null artwork
+   </td>
+   <td>Throw Exception
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>removeFromCart
+   </td>
+   <td>With null cart
+   </td>
+   <td>Throw Exception
+   </td>
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -581,20 +664,10 @@ _Cart Tests_
    <td>OK
    </td>
   </tr>
-  <tr>
-   <td>updateTotal
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
 </table>
 
 
-_Order Tests_
+_Order Tests - 87.2% Coverage_
 
 
 <table>
@@ -629,6 +702,26 @@ _Order Tests_
    </td>
   </tr>
   <tr>
+   <td>createOrder 
+   </td>
+   <td>With null user, single artwork
+   </td>
+   <td>Throws IllegalArgumentException
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>createOrder
+   </td>
+   <td>With null user, set of artwork
+   </td>
+   <td>Throws IllegalArgumentException
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
    <td>getOrder
    </td>
    <td>
@@ -649,6 +742,16 @@ _Order Tests_
    </td>
   </tr>
   <tr>
+   <td>getOrdersFromUser 
+   </td>
+   <td>With null user 
+   </td>
+   <td>Throw IllegalArgumentException
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
    <td>getMostRecentOrder
    </td>
    <td>With valid input
@@ -659,13 +762,23 @@ _Order Tests_
    </td>
   </tr>
   <tr>
+   <td>getMostRecentOrder
+   </td>
+   <td>With null user
+   </td>
+   <td>Throw IllegalArgumentException
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
    <td>deleteOrder
    </td>
-   <td>
+   <td>With valid parameters
    </td>
-   <td>
+   <td>Deletes the selected order
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -681,7 +794,7 @@ _Order Tests_
   <tr>
    <td>removeFromOrder
    </td>
-   <td>With valid input
+   <td>With single artwork
    </td>
    <td>Removes given artwork from order
    </td>
@@ -689,11 +802,41 @@ _Order Tests_
    </td>
   </tr>
   <tr>
+   <td>removeFromOrder
+   </td>
+   <td>With set of artworks
+   </td>
+   <td>Removes given set of artworks from order
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>removeFromOrder
+   </td>
+   <td>With null order
+   </td>
+   <td>Throw IllegalArgumentException
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
    <td>addToOrder
    </td>
-   <td>With valid input
+   <td>With single artwork
    </td>
    <td>Adds new artwork to order
+   </td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>addToOrder
+   </td>
+   <td>With set of artworks
+   </td>
+   <td>Adds set of artworks to order
    </td>
    <td>OK
    </td>
@@ -719,19 +862,19 @@ _Order Tests_
    </td>
   </tr>
   <tr>
-   <td>updateTotal
+   <td>editIsDelivery
    </td>
-   <td>
+   <td>With valid parameters
    </td>
-   <td>
+   <td>Edits isDelivery attribute
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
 </table>
 
 
-_Address Tests_
+_Address Tests - 77.7% Coverage_
 
 
 <table>
@@ -750,9 +893,9 @@ _Address Tests_
    </td>
    <td>With valid input
    </td>
-   <td>
+   <td>Address created
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -760,9 +903,9 @@ _Address Tests_
    </td>
    <td>With invalid user
    </td>
-   <td>
+   <td>Throw IllegalArgumentException
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -820,9 +963,9 @@ _Address Tests_
    </td>
    <td>With valid input
    </td>
-   <td>
+   <td>Address with inputted ID returned 
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -850,9 +993,9 @@ _Address Tests_
    </td>
    <td>With valid input
    </td>
-   <td>
+   <td>Updates address information
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -868,7 +1011,7 @@ _Address Tests_
 </table>
 
 
-_Shipment Tests_
+_Shipment Tests - 83.5% Coverage_
 
 
 <table>
@@ -899,7 +1042,7 @@ _Shipment Tests_
    </td>
    <td>Throw illegal argument exception
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -929,7 +1072,7 @@ _Shipment Tests_
    </td>
    <td>Throw illegal argument exception
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -945,41 +1088,51 @@ _Shipment Tests_
   <tr>
    <td>getUserOfShipment
    </td>
-   <td>
+   <td>With valid parameters 
    </td>
-   <td>
+   <td>Returns user of shipment
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
    <td>getAddressOfShipment
    </td>
-   <td>
+   <td>With valid parameters
    </td>
-   <td>
+   <td>Returns the address of given shipment
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
    <td>getShipmentOfOrder
    </td>
-   <td>
+   <td>With valid parameters
    </td>
-   <td>
+   <td>Returns the shipment of given order
    </td>
-   <td>
+   <td>OK
+   </td>
+  </tr>
+  <tr>
+   <td>getShipmentOfOrder
+   </td>
+   <td>With invalid order
+   </td>
+   <td>Throw IllegalArgumentException
+   </td>
+   <td>OK
    </td>
   </tr>
   <tr>
    <td>getShipmentsOfUser
    </td>
-   <td>
+   <td>With invalid user 
    </td>
-   <td>
+   <td>Throw IllegalArgumentException
    </td>
-   <td>
+   <td>OK
    </td>
   </tr>
   <tr>
@@ -1052,28 +1205,4 @@ _Shipment Tests_
    <td>OK
    </td>
   </tr>
-</table>
-
-_Controller Testing_
-
-The controller tests test the functionality of the GET/POST/PUT/DELETE methods in the controller, and use the actual service class methods to interact with the database instead of using Mockito to stub tests
-
-User Controller Tests
-
-Artwork Controller Tests
-
-Address Controller Tests
-
-Cart Controller Tests
-
-Order Controller Tests
-
-Payment Controller Tests
-
-Shipment Controller Tests
-
-Other means of Quality assurance
-
-Static QA
-
-Code review -- Each segment of the code is reviewed asynchronously (the “modern” code review process as introduced in class). 
+</table> 
