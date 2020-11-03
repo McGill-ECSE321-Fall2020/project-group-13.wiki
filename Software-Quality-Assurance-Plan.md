@@ -9,6 +9,11 @@ In line with what was learned in class and tutorials, we are using the JUnit 5 f
 **Test Coverage Criteria:**
 In order to balance time efficiency with test completeness, we aimed for a line coverage of 85% and a method coverage of 95%. 
 
+**Static QA:**
+Our team follows a mix of traditional and modern code review process. Two members are in the Unit Test and Service team. Two other members are in the Controller methods and REST API team. After one member finishes working his share of code, he pushes the code to Github, and the code is reviewed by the other member in charge of that part of the code. The feedbacks are relayed to the author by a meeting. 
+
+**Unit Test Result summary:**
+Our team meets the test coverage goal. The line coverage for the Services is at 91%. The method coverage for the Services is greater than 98%. 
 # **Unit Testing Plan**
 
 _Class Testing_
@@ -1207,5 +1212,3 @@ _Shipment Tests - 92% Coverage_
    </td>
   </tr>
 </table> 
-**Static QA:**
-Our team follows a mix of traditional and modern code review process. Two members are in the Unit Test and Service team. Two other members are in the Controller methods and REST API team. After one member finishes working his share of code, he pushes the code to Github, and the code is reviewed by the other member in charge of that part of the code. The feedbacks are relayed to the author by a meeting. 
