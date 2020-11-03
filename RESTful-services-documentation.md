@@ -1,42 +1,42 @@
 # User
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
 |---|---|---|---|---|
-| POST  | /newuser  | Create a new user with the username and password given as parameters  | @RequestParam String username, @RequestParam String email, @RequestParam String password  | serialized User object |
+| POST  | /newuser  | Create a new user with the username and password given as parameters  | @RequestParam String username, @RequestParam String email, @RequestParam String password  | User |
 | DELETE  | /user/{username}/delete  | Deletes the user whose username is given  | @PathVariable String username | **true** if the user was properly deleted. **false** otherwise|
-| PUT  | /user/{username}/edit  | Edit user attributes based on parameters given  | @PathVariable String username, @RequestBody User user  |  serialized User object with updated attributes |
+| PUT  | /user/{username}/edit  | Edit user attributes based on parameters given  | @PathVariable String username, @RequestBody User user  |  User with update attributes |
 
 # Payment
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
 |---|---|---|---|---|
-| POST  | /order/{orderId}/pay  | Create a new payment and link it to the order with id orderId  | @PathVariable int orderId, @RequestBody Payment payment  | Serialized payment object |
-| GET  | /payments/gallery  | Calculate the commission made by the art gallery since the given date  | @RequestParam @DateTimeFormat(iso = DateTimeFormat.ISO.DATE) java.util.Date date  | Commission made (USD) double  |
+| POST  | /order/{orderId}/pay  | Create a new payment and link it to the order with id orderId  | @PathVariable int orderId, @RequestBody Payment payment  | Payment |
+| GET  | /payments/gallery  | Calculate the commission made by the art gallery since the given date  | @RequestParam @DateTimeFormat(iso = DateTimeFormat.ISO.DATE) java.util.Date date  | Commission made (USD) as a double |
 | GET  | /payments/{user}/customer  |  Get the payments made by a user |@PathVariable String user | Set of payments made by user  |
 | GET  | /payments/{artist}/artist  | Get the payments made to an artist  | @PathVariable String artist | Set of payments made to artist  |
-| GET  | /payments/{id}  | Get a payment from a payment ID  | @PathVariable Integer id  | Serialized payment object corresponding to the id given|
+| GET  | /payments/{id}  | Get a payment from a payment ID  | @PathVariable Integer id  | Payment |
 
 # Order
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
 |---|---|---|---|---|
-| POST  | /user/{username}/new/order   |   | @PathVariable String username   | OrderDto  |
-| PUT  | /order/{orderId}/delivery  |   | @PathVariable int orderId, @RequestParam boolean delivery | OrderDto  |
-| GET  | /user/{username}/orders  |   | @PathVariable String username  | List<OrderDto>  |
-| GET  | /user/{username}/orders/most-recent  |   | @PathVariable String username  | OrderDto  |
-| GET  | /user/{username}/order/{orderId}  |   | @PathVariableInteger orderId, @PathVariable String username  | OrderDto  |
-| DELETE  | /user/{username}/delete/order/{orderId}  |   | @PathVariable  String username, @PathVariable Integer orderId | String  |
+| POST  | /user/{username}/new/order   | Create new order and link it to user. Fill order with artwork from user cart  | @PathVariable String username   | Order |
+| PUT  | /order/{orderId}/delivery  | Set whether the order will be shipped or not  | @PathVariable int orderId, @RequestParam boolean delivery | updated Order |
+| GET  | /user/{username}/orders  | Get list of all orders associated with user  | @PathVariable String username  | list of orders  |
+| GET  | /user/{username}/orders/most-recent  | Get most recent order made by user  | @PathVariable String username  | Order |
+| GET  | /user/{username}/order/{orderId}  | Get order with ID orderId  | @PathVariableInteger orderId, @PathVariable String username  | Order |
+| DELETE  | /user/{username}/delete/order/{orderId}  | Delete order wiht ID orderId associated with user  | @PathVariable  String username, @PathVariable Integer orderId | _**String**_ |
 
 # Shipment
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
 |---|---|---|---|---|
-| POST  | /order/{id}/shipping  | Create a new shipment and link it to the order with id orderId  | @PathVariable int id, @RequestParam int address, @RequestBody Shipment shipment  | Serialized shipment object |
-| GET  | /user/{username}/shipments  | Get all shipments linked to user  | @PathVariable String username  | List of shipments  |
-|  GET | /order/{id}/shipment  |  Get shipment of order | @PathVariable int id| Serialized shipment object  |
+| POST  | /order/{id}/shipping  | Create a new shipment and link it to the order with id orderId  | @PathVariable int id, @RequestParam int address, @RequestBody Shipment shipment  | Shipment |
+| GET  | /user/{username}/shipments  | Get all shipments linked to user  | @PathVariable String username  | Set of shipments  |
+|  GET | /order/{id}/shipment  |  Get shipment of order | @PathVariable int id| Shipment  |
 
 # Address
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
 |---|---|---|---|---|
-| POST  | /user/{username}/new/address   |   | @PathVariable String username, @RequestBody Address address  | AddressDto  |
-| PUT  | /address/{addressId}/update  |   | @PathVariable Integer addressId, @RequestBody Address address  | AddressDto  |
-| GET  |  /user/{username}/addresses |   | @PathVariable String username  | Set<AddressDto>  |
+| POST  | /user/{username}/new/address   | Create a new address and link it to the user given  | @PathVariable String username, @RequestBody Address address  | Address |
+| PUT  | /address/{addressId}/update  | Update the address whose ID is addressID with the given values  | @PathVariable Integer addressId, @RequestBody Address address  | updated Address |
+| GET  |  /user/{username}/addresses | Get the addresses of user whose username is username | @PathVariable String username  | Set of addresses linked to user  |
 
 # Cart
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
