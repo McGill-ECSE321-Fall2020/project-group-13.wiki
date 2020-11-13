@@ -58,5 +58,6 @@
 | GET  | artwork/{artId}  | Get artwork with ID artId | @PathVariable Integer artId | Artwork |
 | GET  | artwork/{artist}/all  | Get all artwork by artist | @PathVariable String artist | Set of Artwork |
 | GET  | artwork/onPremise  | Get all artwork currently on gallery premise |  | Set of Artwork |
+| GET  | artwork/category | Get all artwork of category | @RequestParam String category | Set of Artwork |
 | DELETE  | artwork/{artId}/delete   |  Delete artwork with ID artId | @PathVariable Integer artId | boolean. **true** if successful. **false** otherwise |
 | PUT  | /artwork/{id}/update  | Update artwork with ID id using the parameters given  | @PathVariable Integer id, @RequestParam String description, @RequestParam String title, @RequestParam String creationDate, @RequestParam String dimensions, @RequestParam String medium, @RequestParam String collection, @RequestParam String imageURL, @RequestParam boolean artworkSold, @RequestParam boolean OnPremise, @RequestParam double worth  |  updated Artwork |
