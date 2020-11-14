@@ -8,6 +8,7 @@
 | DELETE  | /user/{username}/delete  | Deletes the user whose username is given  | @PathVariable String username | **true** if the user was properly deleted. **false** otherwise|
 | PUT  | /user/{username}/edit  | Edit user attributes based on parameters given  | @PathVariable String username, @RequestBody User user  |  User with updated attributes |
 | GET  | /user/{username}/login  | Send authentication details to backend to login  | @PathVariable String username, @RequestParam String password  |  **if login successful**: User<br>**Else**: 500 error |
+| GET  | /user/{username}/view| Send user details to be displayed on frontend  | @PathVariable String username  |  user|
 
 # Payment
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
