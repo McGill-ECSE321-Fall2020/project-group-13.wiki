@@ -55,7 +55,7 @@
 # Artwork
 | Request type  | Endpoints  | Method description  | Inputs  | Outputs  |
 |---|---|---|---|---|
-| POST  | /artwork/new  | Create a new artwork with the parameters given  | @RequestParam String title, @RequestParam String[] artist , @RequestParam double worth, @RequestParam String url  | Artwork |
+| POST  | /artwork/new  | Create a new artwork with the parameters given  | @RequestParam String title, @RequestParam String[] artist , @RequestParam double worth, @RequestParam String imageURL  | Artwork |
 | GET  | artwork/byId/{artId}  | Get artwork with ID artId | @PathVariable Integer artId | Artwork |
 | GET  | artwork/{artist}/all  | Get all artwork by artist | @PathVariable String artist | Set of Artwork |
 | GET  | artwork/all | Get all artworks by all artists |  | Set of Artwork |
