@@ -60,6 +60,7 @@
 | GET  | artwork/{artist}/all  | Get all artwork by artist | @PathVariable String artist | Set of Artwork |
 | GET  | artwork/all | Get all artworks by all artists |  | Set of Artwork |
 | GET  | artwork/onPremise  | Get all artwork currently on gallery premise |  | Set of Artwork |
+| GET  | artwork/onPremise/available  | Get artwork currently on gallery premise on sale |  | Set of Artwork |
 | GET  | artwork/byCategory/{category} | Get all artwork of category | @RequestParam String category | Set of Artwork |
 | GET  | artwork/byTitle/{title} | Get all artwork with title | @RequestParam String title | Set of Artwork |
 | DELETE  | artwork/{artId}/delete   |  Delete artwork with ID artId | @PathVariable Integer artId | boolean. **true** if successful. **false** otherwise |
