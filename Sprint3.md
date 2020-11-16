@@ -14,7 +14,7 @@
 | Name             | Contribution                                                                                                        | Hours |
 |------------------|---------------------------------------------------------------------------------------------------------------------|-------|
 | Matthias Arabian | Login page and cookie handling,  Create account page, Deploy to Heroku,     View Cart;                        |  36  |
-| Cesar Arnouk     | Checkout Page, Order page                                           |  30 |
+| Cesar Arnouk     | Checkout Page, Order page                                           |  32 |
 | David Deng       | Public User page, Edit Profile page, Upload Artwork page with Firebase storage, and edit artwork page. Project Report maintenance | 36  |
 | Jake Pogharian   | Created Search bar functionality;   Categories page; Deploy to Heroku       |30 |
 | Ibrahim Taseer   | Architectural Model Document draft; Home page; Nav Bar; Image Display components; significant frontend styling work; Categories                        | 32 |
