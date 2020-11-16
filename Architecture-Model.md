@@ -83,4 +83,5 @@ Handles all requests related to shipping. Handles all requests related to the sh
 
 # Persistence
 The Persistence layer enables business services to communicate with the Heroku Postgres database and perform CRUD operations on the objects generated from the model. 
-# Firebase: It is an external component. It handles the storage of the images uploaded into our system. The frontend hands the images directly to the firebase storage. When the storage process is completed, an image URL will be sent to the backend for storage. It can be considered part of persistence if we use a high level of abstraction. 
+# Firebase
+It is an external component. It handles the storage of the images uploaded into our system. The frontend hands the images directly to the firebase storage. When the storage process is completed, an image URL will be sent to the backend for storage. It can be considered part of persistence if we use a high level of abstraction. 
