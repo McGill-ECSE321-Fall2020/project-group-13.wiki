@@ -1,8 +1,12 @@
 ![](https://github.com/McGill-ECSE321-Fall2020/project-group-13/blob/master/image/Basic%20Sales%20Process.jpeg)
 
-The graph above illustrates the functional components. Our system makes use of a layered architecture. Front end, backend, and persistence are our three main layers. The front end handles basic input validation and information display. The backend handles the business logic. The persistence stores the data. Our platform is Heroku, where the entire system is housed. The frontend is housed in a different app from the app holding persistence and backend. 
+The graph above illustrates the functional components. Our system makes use of a layered architecture. Front end, backend, and persistence are our three main layers. The front end handles basic input validation and information display. The backend handles the business logic. The persistence stores the data. Our platform is Heroku, where the entire system is housed. The frontend is housed in a different app from the app holding persistence and backend. The user interacts with this system through a website or through an Android application. 
 # Frontend
+## Web frontend
+This subsystem takes data from the backend through REST API and displays them using Vue.JS. It is comprised of different "pages", each of which makes use of reusable components such as a Navbar. 
 
+## Android frontend
+This subsystem takes data from the backend and displays them in a mobile platform. The internal working largely mirrors that of the web frontend, so we do not repeat the structure here. 
 ### Login Page
 
 The login page allows users to enter their username or password and log into their profile.
@@ -78,5 +82,5 @@ Handles all requests related to shipping. Handles all requests related to the sh
 
 
 # Persistence
-The Persistence layer enables business services to communicate with the Heroku database and perform CRUD operations on the objects generated from the model.
-Firebase: It is an external component. It handles the storage of the images uploaded into our system. 
+The Persistence layer enables business services to communicate with the Heroku Postgres database and perform CRUD operations on the objects generated from the model. 
+# Firebase: It is an external component. It handles the storage of the images uploaded into our system. The frontend hands the images directly to the firebase storage. When the storage process is completed, an image URL will be sent to the backend for storage. It can be considered part of persistence if we use a high level of abstraction. 
