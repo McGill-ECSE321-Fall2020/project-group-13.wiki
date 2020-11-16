@@ -24,3 +24,6 @@ Welcome to the project-group-13 wiki!
 [Sprint 2](Sprint2)
 <br><br>
 [Sprint 3](Sprint3)
+
+## KNOWN ISSUE
+* For the web frontend, the create account page sometimes does not register your input after clicking submit. In that case, please simply re-enter your information and submit again. Our team is aware of the issue and will be updating the code when more resources are available. 
