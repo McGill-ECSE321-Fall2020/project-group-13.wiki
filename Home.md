@@ -13,7 +13,7 @@ Welcome to the project-group-13 wiki!
 [Project Requirement](Requirements)
 <br>
 <br>
-[Use Cases](Use_Cases)
+[Use Cases](Use_Cases)<br><br>
 [Architectural Model](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/Architecture-Model)
 
 
