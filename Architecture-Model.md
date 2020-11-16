@@ -1,6 +1,6 @@
 ![](https://github.com/McGill-ECSE321-Fall2020/project-group-13/blob/master/image/Basic%20Sales%20Process.jpeg)
 
-
+The graph above illustrates the functional components. Our system makes use of a layered architecture. Front end, backend, and persistence are our three main layers. The front end handles basic input validation and information display. The backend handles the business logic. The persistence stores the data. Our platform is Heroku, where the entire system is housed. The frontend is housed in a different app from the app holding persistence and backend. 
 # Frontend
 
 ### Login Page
@@ -79,3 +79,4 @@ Handles all requests related to shipping. Handles all requests related to the sh
 
 # Persistence
 The Persistence layer enables business services to communicate with the Heroku database and perform CRUD operations on the objects generated from the model.
+Firebase: It is an external component. It handles the storage of the images uploaded into our system. 
