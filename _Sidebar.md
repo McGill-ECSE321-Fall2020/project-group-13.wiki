@@ -8,7 +8,7 @@
 # Documentation
 ### [Integration testing of RESTful services](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/Integration-Testing)
 ### [Software Quality Assurance Plan](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/Software-Quality-Assurance-Plan)
-
+### [How to run](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/Build-System-Specification)
 # Travis CI
 ### [Automatic-deploy-of-frontend](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/Automatic-deploy-of-frontend-using-Travis-CI)
 
