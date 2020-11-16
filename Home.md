@@ -14,7 +14,7 @@ Welcome to the project-group-13 wiki!
 <br>
 <br>
 [Use Cases](Use_Cases)
-
+[Architectural Model](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/Architecture-Model)
 
 
 ## SPRINT REPORTS
