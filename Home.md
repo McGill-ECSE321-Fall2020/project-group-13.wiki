@@ -1,4 +1,5 @@
 Welcome to the project-group-13 wiki!
+<br>
 [The link to the ShareArt online art marketplace](https://project-group-13-frontend.herokuapp.com/#/)
 <br>
 [Click here to see the team overview](Team)
