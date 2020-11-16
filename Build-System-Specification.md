@@ -1,1 +1,1 @@
-d
+To run the frontend application locally, run "npm run dev" from the terminal. The application is deployed to http://127.0.0.1:8087/. <br> <br> To run the frontend application on Heroku, run "npm run build" from the terminal. The application is deployed to https://project-group-13-frontend.herokuapp.com/#/. <br>To run the backend application, run "./gradlew build". The application is deployed to http://127.0.0.1:8080/ or https://project-group-13-backend.herokuapp.com/#/ depending on the configuration.
