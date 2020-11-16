@@ -39,7 +39,7 @@
 * Everyone presented his version of the wireframe (UI-mockup of page)
 * Decided to use Vue
 * Ibrahim presented the colour scheme of green and white. The majority approved. 
-* Decided on an architecture model. 
+* Decided on an architecture model after consulting with the class slides as a group. 
 
 ## Meeting 3
 **Attendees**: Matthias Arabian, Cesar Arnouk, Jake Pogharian, Ibrahim Taseer, David Deng
@@ -50,7 +50,7 @@
 * Decided to finish the static content by November 12th to prepare for linking with the backend
 * Decided to use cookie and reusable components to maintain uniformity between pages.
 
-<br>(Multiple work sessions held between Meeting 3 and Meeting 4. No significant design decisions made.)<br>
+<br>(Multiple work sessions held between Meeting 3 and Meeting 4. No significant design decisions made. Further tasks were assigned (see task distribution table above))<br>
 ## Meeting 4
 **Attendees**: Matthias Arabian, Cesar Arnouk, David Deng, Jake Pogharian, Ibrahim Taseer
 #### Date: November 15th, 2020
