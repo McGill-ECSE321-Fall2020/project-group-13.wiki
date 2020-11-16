@@ -55,5 +55,27 @@ Handles GET, PUST, PUT, DELETE requests from the frontend and calls the appropri
 
 # Business Services
 
+### Art Service 
+Handles all requests related to art. Creates, edits, deletes and gets artwork by any given criteria 
+
+### Cart Service 
+Handles all requests related to the cart. Creates, edits, deletes and gets cart by any given criteria 
+
+### Address Service 
+Handles all requests related to address. Handles all requests related to the addresses. Creates, edits, deletes and gets addresses by any given criteria 
+
+### Order Service 
+Handles all requests related to order. Handles all requests related to the order. Creates, edits, deletes and gets orders by any given criteria 
+
+### Payment Service 
+Handles all requests related to payment. Handles all requests related to the payments. Creates, edits, deletes and gets payments by any given criteria 
+
+### User Service 
+Handles all requests related to the user. Handles all requests related to the user. Creates, edits, deletes and gets users by any given criteria 
+
+### Shipping Service 
+Handles all requests related to shipping. Handles all requests related to the shipments. Creates, edits, deletes and gets shipments by any given criteria 
 
 
+# Persistence
+The Persistence layer enables business services to communicate with the Heroku database and perform CRUD operations on the objects generated from the model.
