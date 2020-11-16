@@ -39,34 +39,24 @@
 * Everyone presented his version of the wireframe (UI-mockup of page)
 * Decided to use Vue
 * Ibrahim presented the colour scheme of green and white. The majority approved. 
+* Decided on an architecture model. 
 
 ## Meeting 3
 **Attendees**: Matthias Arabian, Cesar Arnouk, Jake Pogharian, Ibrahim Taseer, David Deng
 #### Date: November 11th, 2020
 #### Time: 9:30AM to 10:30AM
 #### Minutes
-* Assigned Github issues and pages: Matthias will work on login/signup. 
+* Assigned Github issues and pages: Matthias will work on login/signup. Cesar will work on checkout page. Ibrahim will continue to work on home. Jake will work on search bar. David will work on public user profile page. 
+* Decided to finish the static content by November 12th to prepare for linking with the backend
+* Decided to use cookie and reusable components to maintain uniformity between pages.
 
+<br>(Multiple work sessions held between Meeting 3 and Meeting 4. No significant design decisions made.)<br>
 ## Meeting 4
 **Attendees**: Matthias Arabian, Cesar Arnouk, David Deng, Jake Pogharian, Ibrahim Taseer
-#### Date: October 5th, 2020
-#### Time: 4:00PM to 12:30AM
+#### Date: November 15th, 2020
+#### Time: 8:00AM to 12:30AM
 #### Minutes
-* Decided that the Artist class, Admin class, and Customer class will all be replaced by a single User class
-* Assigned tasks as follows:
-    - Matthias: Implement and test Persistence Layer for Cart class and Order class
-    - Cesar: Implement and test Persistence Layer for User class, general debug
-    - David: Implement and test Persistence Layer for Payment class, document domain model design decisions
-    - Jake: Implement and test Persistence Layer for Artwork class, Test Address class
-    - Ibrahim: Implement and test Persistence Layer for Shipment class, Create use case diagrams
-* Decided that we will all work on the same branch, since the classes are interdependent
-* Approved the final domain model
-
-## Meeting 5
-**Attendees**: Matthias Arabian, Cesar Arnouk, David Deng, Jake Pogharian, Ibrahim Taseer
-#### Date: October 9th, 2020
-#### Time: 4:00PM to 5:30PM
-#### Minutes
+* Decided that the shipping class will not need its own separate page. 
 * Approved the code and the documentation for submission
 
 
