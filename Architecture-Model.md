@@ -55,7 +55,7 @@ Displays account details of the logged-in user and allows user to change account
 
 # REST Controller 
 
-Handles GET, PUST, PUT, DELETE requests from the frontend and calls the appropriate business service methods with the proper parameters
+Handles GET, POST, PUT, DELETE requests from the frontend and calls the appropriate business service methods with the proper parameters
 
 # Business Services
 
