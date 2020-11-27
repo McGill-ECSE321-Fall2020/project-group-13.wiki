@@ -19,12 +19,12 @@
 ## Efforts Table
 | Name             | Contribution                                                                                                        | Hours |
 |------------------|---------------------------------------------------------------------------------------------------------------------|-------|
-| Matthias Arabian | Login page and session authentication                              |  10  |
-| Cesar Arnouk     | Artwork Detail page                                              |  10 |
-| David Deng       | Home page; document domain model design decisions; Create GitHub Wiki | 11  |
-| Jake Pogharian   | Checkout page         |10 |
-| Ibrahim Taseer   | Checkout page, Homepage                                  | 10 |
-Note: the number of hours are almost all the same because almost all the work was done in work sessions.
+| Matthias Arabian | Login page and session authentication                              |  8  |
+| Cesar Arnouk     | Artwork Detail page                                              |  8 |
+| David Deng       | Home page; document domain model design decisions; Create GitHub Wiki | 9  |
+| Jake Pogharian   | Checkout page         |8 |
+| Ibrahim Taseer   | Checkout page, Homepage                                  | 8 |
+* Note: the number of hours are almost all the same because almost all the work was done in work sessions.
 # Condensed Meeting Minutes
 *All meetings are virtual for this sprint. Work sessions where no notable decisions are made are not shown.*
 ## Meeting 1
