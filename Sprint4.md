@@ -19,11 +19,11 @@
 ## Efforts Table
 | Name             | Contribution                                                                                                        | Hours |
 |------------------|---------------------------------------------------------------------------------------------------------------------|-------|
-| Matthias Arabian | Login page and session authentication                              |  8  |
-| Cesar Arnouk     | Artwork Detail page                                              |  8 |
-| David Deng       | Home page; document domain model design decisions; Create GitHub Wiki | 9  |
-| Jake Pogharian   | Checkout page         |8 |
-| Ibrahim Taseer   | Checkout page, Homepage                                  | 8 |
+| Matthias Arabian | Login page and session authentication                              |  9  |
+| Cesar Arnouk     | Artwork Detail page                                              |  9 |
+| David Deng       | Home page; document domain model design decisions; Create GitHub Wiki | 10  |
+| Jake Pogharian   | Checkout page         |9 |
+| Ibrahim Taseer   | Checkout page, Homepage                                  | 9 |
 * Note: the number of hours are almost all the same because almost all the work was done in work sessions.
 # Condensed Meeting Minutes
 *All meetings are virtual for this sprint. Work sessions where no notable decisions are made are not shown.*
@@ -55,7 +55,7 @@
 ## Meeting 4
 **Attendees**: Matthias Arabian, Cesar Arnouk, David Deng, Jake Pogharian, Ibrahim Taseer
 #### Date: November 27th, 2020
-#### Time: 9AM to 6PM
+#### Time: 11AM to 6PM
 #### Minutes (note: this meeting is mostly a work session)
 * Approved the code and the documentation for submission
 
