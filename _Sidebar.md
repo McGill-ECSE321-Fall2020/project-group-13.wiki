@@ -16,5 +16,6 @@
 ### [Sprint 1](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/sprint1)
 ### [Sprint 2](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/Sprint2)
 ### [Sprint 3](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/Sprint3)
+### [Sprint 4](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/Sprint4)
 # RESTful Services documentation
 ### [RESTful services documentation](https://github.com/McGill-ECSE321-Fall2020/project-group-13/wiki/RESTful-services-documentation)
