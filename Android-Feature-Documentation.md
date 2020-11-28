@@ -1,7 +1,7 @@
 Welcome to the vibrant community of ShareArt! In this page, you will find how to interact with the app and do basic tasks with it. 
 <br>![](https://scontent.xx.fbcdn.net/v/t1.15752-9/126569725_210620213804867_1573821788587955764_n.png?_nc_cat=102&ccb=2&_nc_sid=58c789&_nc_ohc=E4Of5EcI-VAAX9Yu0hB&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=b765a1e0aaffbbba795b262842bf8d9f&oe=5FE8B07E)<br>
 
-Once inside the homepage, we can navigate to one of the artwork's page by simply clicking on it. The application then renders the following:
+Once inside the homepage, we can either search for an artwork by title or click on one of the featured artworks. We can navigate to one of the artwork's page by simply clicking on it. The application then renders the following:
 
 <br>![](https://scontent.xx.fbcdn.net/v/t1.15752-9/127615166_414587392913645_8484748094570875037_n.png?_nc_cat=100&ccb=2&_nc_sid=58c789&_nc_ohc=QpN_QCdx9z4AX8Ol3q0&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=92679a8acaf6f1a3d07930830e0ea748&oe=5FE80C83)<br>
 
