@@ -1,6 +1,6 @@
 Welcome to the project-group-13 wiki!
 
-* You can access the ShareArt online art marketplace [here.](https://project-group-13-frontend.herokuapp.com/#/)
+* You can access the ShareArt online art marketplace at http://project-group-13-frontend.herokuapp.com/#/
 
 * [Click here to see the team overview](Team)
 
